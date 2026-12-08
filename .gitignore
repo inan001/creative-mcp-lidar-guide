@@ -1,0 +1,12 @@
+# Large media, point clouds, and local build artifacts
+*.mov
+*.mp4
+*.mp3
+*.wav
+*.ply
+*.db
+*.blend1
+*.bak
+.DS_Store
+__pycache__/
+build/
